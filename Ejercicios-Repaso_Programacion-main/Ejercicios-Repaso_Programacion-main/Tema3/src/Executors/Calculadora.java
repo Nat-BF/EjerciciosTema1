@@ -13,6 +13,7 @@ public class Calculadora {
 		b.join();
 		System.out.println(a.getRes()+b.getRes()); //Se imprime antes de que el calculo termine-- la hebra empieza pero el main termina antes
 
+		
 	}
 
 }

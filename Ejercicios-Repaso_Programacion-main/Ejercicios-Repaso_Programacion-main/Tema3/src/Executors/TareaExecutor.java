@@ -1,7 +1,7 @@
 package Executors;
 
 import java.util.concurrent.Callable;
-//TAREA EJECUTABLE
+//  TAREA EJECUTABLE
 public class TareaExecutor implements Callable<Integer> {
 	private int lo;
 	private int hi;

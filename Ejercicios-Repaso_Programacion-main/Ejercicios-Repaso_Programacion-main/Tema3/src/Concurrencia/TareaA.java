@@ -14,7 +14,7 @@ public class TareaA implements Runnable{ //TAREA ES UNA HEBRA (Thread): extends 
 				return; //si hay un error, terminar la hebra
 			} 
 				//lanza un error- InterruptedException es un CheckException- java las chequea
-				//no se puede poner throw exception si se intenta sobreescribir un metood- cambia la asignatura
+				//no se puede poner throw exception si se intenta sobreescribir un metodo- cambia la asignatura
 		}
 	}
 }

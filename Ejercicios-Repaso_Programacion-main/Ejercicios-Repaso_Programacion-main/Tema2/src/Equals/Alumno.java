@@ -98,7 +98,7 @@ public class Alumno implements Comparable<Alumno>{ //Comparable: objeto puede se
 			//Compara por orden ortografico (a va antes que la c = a menor que c, 2 veces antes)
 		
 		//System.out.println(Double.compare(9.0, 2.0)); //1: 9 es mayor
-		System.out.println(Arrays.toString(alumnos)); //OJO CON EL toSring--IMPRIMIR ARRAYS
+		System.out.println(Arrays.toString(alumnos)); //OJO CON EL toString--IMPRIMIR ARRAYS
 		//System.out.println(a1.compareTo(a2)); //Comparar alumnos según nombre 
 		System.out.println(Arrays.toString(ordenarAlumnos(alumnos))); //OJO CON EL toSring--IMPRIMIR ARRAYS
 		

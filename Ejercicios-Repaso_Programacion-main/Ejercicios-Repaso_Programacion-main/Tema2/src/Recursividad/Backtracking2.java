@@ -62,12 +62,13 @@ public class Backtracking2 {
 		//Salida
 		if (fila == laberinto.mapa.length -1 && columna == laberinto.mapa[0].length -1){
 			laberinto.mapa[fila][columna] = 2;
-			return true;
+			return true; 
 		}
 		
 		//BACKTRACKING
 			//1ºPRUEBO
 		laberinto.mapa[fila][columna] = 2; //poner 2 es avanzar
+		
 			//2ºEXPLORO los distintos caminos
 		if (camino(laberinto,fila+1, columna, visitado) || camino(laberinto,fila-1, columna, visitado) 
 			|| camino(laberinto,fila, columna +1, visitado)|| camino(laberinto,fila, columna -1, visitado)) {
@@ -78,6 +79,8 @@ public class Backtracking2 {
 		
 		return false;
 	}
+	
+	//Probar, exporar y over van seguidos, sin ifs
 	
 	public static void main(String[] args) {
 		int[][] mapa = {{0,0,1,0},
